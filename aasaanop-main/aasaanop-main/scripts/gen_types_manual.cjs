@@ -2,7 +2,7 @@ const https = require('https');
 const fs = require('fs');
 
 const project = "djpihxmlawigeyqrojgq";
-const token = "sbp_4bb7bf1baf68cd780edfcc7e641ac11bde4226d6";
+const token = "";
 
 async function executeSql(query) {
     return new Promise((resolve, reject) => {

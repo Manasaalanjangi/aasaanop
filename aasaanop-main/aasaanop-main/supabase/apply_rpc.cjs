@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const token = 'sbp_e262cd1b865d2cf83a6c02129076057a48b0c154';
+const token = '';
 const projectRef = 'djpihxmlawigeyqrojgq';
 const sqlPath = path.join(__dirname, 'migrations', '20260318100000_follow_ups_table.sql');
 const sql = fs.readFileSync(sqlPath, 'utf8');
